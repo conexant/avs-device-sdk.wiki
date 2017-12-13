@@ -14,14 +14,14 @@ To setup the **AudioSmart® 4-Mic Development Kit for Amazon AVS**, you will nee
 3. **Micro SD Card** (Minimum 8GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-os-to-an-sd-card)).
 4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://a.co/5AJw6Fb)
 5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi 3.
-6. **Internet connection (Ethernet or WiFi)**
+6. **Internet connection (LAN or WLAN)**
 
 ---
 
 # Step-by-Step Setup Summary
 
 Part A. Hardware Setup
-* [Step 1](#Step-1.-Establishing-hardware-connections-between-the-CX20924-EVK-and-the-Microphone/LED-module). Establishing hardware connections between the CX20924 EVK and the Microphone/LED module
+* [Step 1](#step-1-establishing-hardware-connections-between-the-cx20924-evk-and-the-microphoneled-module). Establishing hardware connections between the CX20924 EVK and the Microphone/LED module
 
 Part B. Software Setup
 * [Step 1](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card): Download and write the Raspbian Stretch OS to an SD card]
@@ -52,8 +52,6 @@ Make the following hardware connections between the CX20924 EVK board, the Micro
 	![](assets/Plugging_in_Audio_2.jpg)
 	
 4. Using the HDMI and USB ports on the RPi 3, connect the RPi 3 to the monitor, keyboard, and mouse. 
-
-![](assets/Module_Connected_17.jpg)
 
 When assembled, your setup should look like this:
 
@@ -98,6 +96,8 @@ c. Click <b>Write</b> to write the image to the SD card.
 2. Connect the 5V supply to the J1 connector on the CX20924 EVK board. Use the +5V power supply included with the kit to power the CX20924 EVK board, Microphone / LED module, and the RPi 3. 
 
 **Note:** Power to the RPi 3 is provided from the CX20924 EVK board and the microUSB power on the RPi 3 is not used.
+
+![](assets/Module_Connected_17.jpg)
 
 3.	When the desktop loads, establish a WLAN or LAN connection. If using a WLAN connection, click on the network icon and select the desired network. 
 
