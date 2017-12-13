@@ -1,4 +1,7 @@
 # Overview
+
+![](assets/synaptics-4mic-header.jpg)
+
 This guide provides step-by-step instructions for setting up the **AudioSmart® 4-Mic Development Kit for Amazon AVS** with a Raspberry Pi 3 (RPi 3).
 
 When finished, you'll have a fully functioning Amazon AVS prototype that uses the AudioSmart® 4-Mic Development Kit for Amazon AVS as an audio front end.
@@ -99,15 +102,15 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 ![](assets/Module_Connected_17.jpg)
 
-3.	When the desktop loads, establish a WLAN or LAN connection. If using a WLAN connection, click on the network icon and select the desired network. 
+3. When the desktop loads, establish a WLAN or LAN connection. If using a WLAN connection, click on the network icon and select the desired network. 
 
-4.	Open a terminal and send the following command to get the files necessary for installing the SDK.
+4. Open a terminal and send the following command to get the files necessary for installing the SDK.
 
 	`git clone https://github.com/conexant/avs-device-sdk.git`
 
 ![](assets/step1.jpg)
 
-5.	Once the files are downloaded, go into the avs-device-sdk directory and run the install.sh script
+5. Once the files are downloaded, go into the avs-device-sdk directory and run the install.sh script
 
 	`cd avs-device-sdk`
 	
@@ -115,7 +118,7 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 ![](assets/step3.jpg)
 
-6.	You will need to provide your account credentials, answer several prompts, and acknowledge the Sensory license agreement. Once the Sensory license agreement is complete, the installation will take a few hours to finish.
+6. You will need to provide your account credentials, answer several prompts, and acknowledge the Sensory license agreement. Once the Sensory license agreement is complete, the installation will take a few hours to finish.
 
 ![](assets/step4.jpg)
 
@@ -123,17 +126,21 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 ![](assets/step6.jpg)
 
+**For the 4-Mic setup, ensure option '2' is selected for the following screen:**
+
 ![](assets/step7.jpg)
 
-7.	When the setup is complete, you will see a message prompting you to open a browser and go to http://localhost:3000 . 
+7. When the setup is complete, you will see a message prompting you to open a browser and go to http://localhost:3000 . 
 
-	**Note***: Prior to this step you must have a registered product. Follow these [instructions](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile) to register your product and create a security profile.
+	**Note**: Prior to this step you must have a registered product. Follow these [instructions](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile) to register your product and create a security profile.
 
 When you navigate to the page, you will be asked to login with your Amazon account credentials. After logging in, you should see the page below:
 
 ![](assets/step8.jpg)
 
-8.	Once you have logged in to your amazon account, you should see the following message in the terminal. You are done with the setup and ready to run the sample app!
+8. Once you have logged in to your Amazon account, you should see the following message in the terminal. You are done with the setup and ready to run the sample app! 
+
+**Note: Reboot the RPi 3 before running the setup**
 
 ![](assets/step8_1.jpg)
 

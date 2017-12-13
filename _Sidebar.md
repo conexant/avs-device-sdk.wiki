@@ -1,7 +1,7 @@
 ## [Home](https://github.com/conexant/avs-device-sdk/wiki)
 
-**AudioSmart Development Kit for Amazon AVS**    
-* 2-Mic Development Kit for Amazon AVS
+**AudioSmart Development Kit for Amazon AVS** 
+* [2-Mic Development Kit for Amazon AVS](https://github.com/conexant/avs-device-sdk/wiki/2-Mic-Development-Kit-User-Guide)
 * [4-Mic Development Kit for Amazon AVS](https://github.com/conexant/avs-device-sdk/wiki/4-Mic-Development-Kit-User-Guide)
 
 **Resources**  
