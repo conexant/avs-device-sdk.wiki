@@ -14,7 +14,7 @@ To setup the **AudioSmart® 4-Mic Development Kit for Amazon AVS**, you will nee
 
 1. **AudioSmart® 4-Mic Development Kit for Amazon AVS** - [Buy](https://www.synaptics.com/partners/amazon/ds20924)
 2. **Raspberry Pi 3** - Buy at Amazon - [RPi 3](http://a.co/91FkSf3)
-3. **Micro SD Card** (Minimum 8GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-os-to-an-sd-card)).
+3. **Micro SD Card** (Minimum 8GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card)).
 4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://a.co/5AJw6Fb)
 5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi 3.
 6. **Internet connection (LAN or WLAN)**

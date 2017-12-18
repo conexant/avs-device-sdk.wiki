@@ -1,6 +1,6 @@
 # Overview
 
-![](assets/conexant-pi.png)
+![](assets/synaptics-2mic-header.jpg)
 
 This guide provides step-by-step instructions for setting up the **AudioSmart® 2-Mic Development Kit for Amazon AVS** with a Raspberry Pi 3 (RPi 3).
 
@@ -15,7 +15,7 @@ Before you get started, let's review what you'll need:
 1. **AudioSmart 2-Mic Development Kit for Amazon AVS** - [Buy](https://www.synaptics.com/partners/amazon/ds20921)
 2. **Raspberry Pi 3** - Buy at Amazon - [RPi 3](https://amzn.com/B01CD5VC92)
 3. **Micro-USB power cable** for RPi 3.
-4. **Micro SD Card** (Minimum 8 GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-os-to-an-sd-card)). 
+4. **Micro SD Card** (Minimum 8 GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card)). 
 5. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://amzn.com/B007OYAVLI)
 6. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the RPi 3.
 7. **Internet connection (LAN or WLAN)**
@@ -28,7 +28,7 @@ Part A. Hardware Setup
 * [Step 1](#step-1-establishing-hardware-connection-between-the-evk-and-rpi-3) Establishing hardware connections between the EVK and RPi 3 
 
 Part B. Software Setup
-* [Step 1](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card): Download and write the Raspbian Stretch OS to an SD card]
+* [Step 1](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card): Download and write the Raspbian Stretch OS to an SD card
 * [Step 2](#step-2-install-configure-and-build-the-sdk): Install, Configure, and build the SDK
 
 ## Part A. Hardware Setup
