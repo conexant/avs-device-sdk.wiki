@@ -4,7 +4,7 @@
 
 This guide provides step-by-step instructions for setting up the **AudioSmart® 2-Mic Development Kit for Amazon AVS** with a Raspberry Pi 3 (RPi 3).
 
-When finished, you'll have a fully functioning Amazon AVS prototype that uses the AudioSmart® 2-Mic Development Kit for Amazon AVS as an audio front end.
+When complete, you'll have a fully functioning Amazon AVS prototype that uses the AudioSmart® 2-Mic Development Kit for Amazon AVS as an audio front end.
 
 ---
 
@@ -113,6 +113,8 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 6. You will need to provide your account credentials, answer several prompts, and acknowledge the Sensory license agreement. Once the Sensory license agreement is complete, the installation will take less than an hour to finish.
 
+**Note**: Prior to this step you must have a registered product. Follow these [instructions](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile) to register your product and create a security profile.
+
 ![](assets/step4.jpg)
 
 ![](assets/step5.jpg)
@@ -125,11 +127,11 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 7. When the setup is complete, you will see a message prompting you to open a browser and go to http://localhost:3000 . 
 
-	**Note**: Prior to this step you must have a registered product. Follow these [instructions](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile) to register your product and create a security profile.
-
 When you navigate to the page, you will be asked to login with your Amazon account credentials. After logging in, you should see the page below:
 
 ![](assets/step8.jpg)
+
+**Note**: If you run into issues accessing http://localhost:3000 verify internet connectivity. Else, check if the Allowed Origins/Allowed Return URLs are configured properly. (See Step 3 under Security Profile [here](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile)
 
 8. Once you have logged in to your Amazon account, you should see the following message in the terminal. You are done with the setup and ready to run the sample app! 
 
