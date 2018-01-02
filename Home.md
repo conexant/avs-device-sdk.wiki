@@ -1,5 +1,5 @@
 ## About the project
-This wiki provides instructions for setting up the C++ SDK with Synaptics' AudioSmart 2/4 Microphone Development Kit. 
+This wiki provides instructions for setting up the C++ SDK with Synaptics' AudioSmart 2 and 4 Microphone Development Kits. 
 
 ## What is the Alexa Voice Service (AVS)?
 The Alexa Voice Service (AVS) enables developers to integrate Alexa directly into their products, bringing the convenience of voice control to any connected device. AVS provides developers with a full suite of resources to quickly and easily build Alexa-enabled products, including APIs, hardware development kits, software development kits, and documentation.

@@ -85,7 +85,7 @@ b. Select the device drive in the <b>Device</b> drop down menu to write the Rasp
 c. Click <b>Write</b> to write the image to the SD card.
 </pre>
 
-5. After the image has finished writing, insert the microSD card into the RPi 3.
+5. When you get a pop-up message 'Write Successful', the Raspbian OS is ready.
 
 --- 
 
@@ -141,7 +141,7 @@ When you navigate to the page, you will be asked to login with your Amazon accou
 
 ---
 
-### Step 3: Running the Setup
+### Step 3: Running the AVS SDK sample app
 
 Prior to completing the steps described in this section, the following tasks should be completed:
 
@@ -151,13 +151,31 @@ Prior to completing the steps described in this section, the following tasks sho
 * Hardware setup complete
 * The install.sh has been run and is finished
 
-Open a terminal and send the following command to run the sample app:
+Configure volume settings before running the SDK sample app. Open a terminal and send the following command:
+
+`alsamixer`
+
+Configure the volume setting for the <b>bcm2835 ALSA</b> sound card as well as the <b>I2S RX 16K TX 48K</b> sound card. Refer to screen captures below:
+
+![](assets/alsamixer_1.png)
+
+![](assets/alsamixer_2.jpg)
+
+![](assets/alsamixer_3.jpg)
+
+After configuring both cards, exit the alsamixer and send the command:
+
+`sudo alsactl store`
+
+![](assets/alsamixer_4.jpg)
+
+Open a terminal and send the following command to run the SDK sample app:
 
 `bash run.sh`
 	
 ![](assets/step9_running.jpg)
 
-When the sample app is ready to be used, you should see the following screen:
+When the AVS SDK sample app is ready to be used, you should see the following screen:
 
 ![](assets/step9_running2.jpg)
 
