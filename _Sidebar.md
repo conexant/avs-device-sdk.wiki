@@ -16,5 +16,6 @@
 * [Build libcurl with nghttp2 for macOS](https://github.com/alexa/alexa-client-sdk/wiki/How-to-build-libcurl-with-nghttp2-for-macos) 
 * [Cross-compile for iOS](https://github.com/alexa/avs-device-sdk/wiki/How-to-cross-compile-the-AVS-Device-SDK-for-iOS) 
 * [Runtime Configuration for CA Certificates](https://github.com/alexa/avs-device-sdk/wiki/Runtime-Configuration-for-CA-Certificates) 
+* [Conexant Siena Driver](https://raw.githubusercontent.com/wiki/conexant/avs-device-sdk/assets/Conexant_Siena_Driver.rar)
 
 [**Issue Reporting Guide**](https://github.com/alexa/avs-device-sdk/wiki/Issue-Reporting-Guide)  
