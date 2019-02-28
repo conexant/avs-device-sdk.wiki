@@ -122,21 +122,27 @@ c. Click <b>Write</b> to write the image to the SD card.
 **For the 2-Mic setup, ensure these options are selected for the following screens:**
 
 Select **1** for no LED ring.
+
 ![](assets/install3.png)
 
 Select **1** for RPi.
+
 ![](assets/install4.png)
 
 Select **1** for USB from DSP.
+
 ![](assets/install5.png)
 
 If using the Embedded Synaptics Smart Trigger (recommended), select **3** for None. Otherwise select **1**.
+
 ![](assets/install6.png)
 
 If you selected you will be using the Embedded Synaptics Smart Trigger, select **1** for GPIO. Otherwise Select **2**.
+
 ![](assets/install7.png)
 
 Select **1** for On.
+
 ![](assets/install8.png)
 
 

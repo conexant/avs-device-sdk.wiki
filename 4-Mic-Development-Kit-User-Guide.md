@@ -131,21 +131,27 @@ c. Click <b>Write</b> to write the image to the SD card.
 **For the 4-Mic setup, ensure these options are selected for the following screens:**
 
 Select **3** for 32 LED ring.
+
 ![](assets/install3.png)
 
 Select **2** for CX2X72X.
+
 ![](assets/install4.png)
 
 Select **1** for USB from DSP.
+
 ![](assets/install5.png)
 
 Select **1** for Sensory.
+
 ![](assets/install6.png)
 
 Select **3** for None. 
+
 ![](assets/install7.png)
 
 Select **1** for On.
+
 ![](assets/install8.png)
 
 
