@@ -2,7 +2,7 @@
 
 ![](assets/synaptics-4mic-header.jpg)
 
-This guide provides step-by-step instructions for setting up the **AudioSmart® 4-Mic Development Kit for Amazon AVS** with a Raspberry Pi 3 (RPi 3).
+This guide provides step-by-step instructions for setting up the **AudioSmart® 4-Mic Development Kit for Amazon AVS** with a Raspberry Pi 3 (RPi3).
 
 When complete, you'll have a fully functioning Amazon AVS prototype that uses the AudioSmart® 4-Mic Development Kit for Amazon AVS as an audio front end.
 
@@ -13,10 +13,10 @@ When complete, you'll have a fully functioning Amazon AVS prototype that uses th
 To setup the **AudioSmart® 4-Mic Development Kit for Amazon AVS**, you will need:
 
 1. **AudioSmart® 4-Mic Development Kit for Amazon AVS** - [Buy](https://www.synaptics.com/partners/amazon/ds20924)
-2. **Raspberry Pi 3** - Buy at Amazon - [RPi 3](http://a.co/91FkSf3)
-3. **Micro SD Card** (Minimum 8GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card)).
-4. **External Speaker** with 3.5mm audio cable - [Buy on Amazon](http://a.co/5AJw6Fb)
-5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the Raspberry Pi 3.
+2. **Raspberry Pi 3** - Buy on Amazon - [RPi3](http://a.co/91FkSf3)
+3. **Micro SD Card** (Minimum 8 GB, Recommended 16 GB) - You will need Raspbian Stretch with Desktop, which you can download and install on your SD card (follow instructions [here](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card)).
+4. **External Speaker** with 3.5mm audio cable
+5. A **USB Keyboard & Mouse**, and an external **HDMI Monitor** to connect to the RPi3.
 6. **Internet connection (LAN or WLAN)**
 
 ---
@@ -24,27 +24,27 @@ To setup the **AudioSmart® 4-Mic Development Kit for Amazon AVS**, you will nee
 # Step-by-Step Setup Summary
 
 Part A. Hardware Setup
-* [Step 1](#step-1-establishing-hardware-connections-between-the-cx20924-evk-and-the-microphoneled-module). Establishing hardware connections between the CX20924 EVK and the Microphone/LED module
+* [Step 1](#step-1-establishing-hardware-connections-between-the-cx20924-evk-and-the-microphoneled-module): Establishing hardware connections between the CX20924 EVK and the Microphone/LED module
 
 Part B. Software Setup
-* [Step 1](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card): Download and write the Raspbian Stretch OS to an SD card]
+* [Step 1](#step-1-download-and-write-the-raspbian-stretch-os-to-an-sd-card): Download and write the Raspbian Stretch OS to an SD card
 * [Step 2](#step-2-install-configure-and-build-the-sdk): Install, Configure, and build the SDK
 
 ## Part A. Hardware Setup
 
 ### Step 1. Establishing hardware connections between the CX20924 EVK and the Microphone/LED module
 
-Make the following hardware connections between the CX20924 EVK board, the Microphone/LED module, and the RPi 3 (Connections between the CX20924 EVK and Microphone / LED module are already established.) 
+Make the following hardware connections between the CX20924 EVK board, the Microphone/LED module, and the RPi3 (Connections between the CX20924 EVK and Microphone / LED module are already established.) 
 
 ![](assets/Kit_final_2.jpg)
 
-1. Connect the cable assembly to the GPIO pins on the RPi. Align the sticker labeled ‘1’ with physical pin 1 on the RPi 3.
+1. Connect the cable assembly to the GPIO pins on the RPi. Align the sticker labeled ‘1’ with physical pin 1 on the RPi3.
 
 ![](assets/Plugging_IO_to_Pi_2.jpg)
 
 2. Connect output of 4-Mic processed signal
 
-	a. Use the USB cable to connect J4 on the CX20924 EVK board to an USB port on the RPi 3.
+	a. Use the USB cable to connect J4 on the CX20924 EVK board to an USB port on the RPi3.
 	
 	![](assets/Plugging_in_USB_2.jpg)
 	
@@ -54,7 +54,7 @@ Make the following hardware connections between the CX20924 EVK board, the Micro
 	
 	![](assets/Plugging_in_Audio_2.jpg)
 	
-4. Using the HDMI and USB ports on the RPi 3, connect the RPi 3 to the monitor, keyboard, and mouse. 
+4. Using the HDMI and USB ports on the RPi3, connect the RPi3 to the monitor, keyboard, and mouse. 
 
 When assembled, your setup should look like this:
 
@@ -74,16 +74,16 @@ When assembled, your setup should look like this:
 
 ![](assets/format_sd_card_3.png) 
 
-2. Download the Raspbian Stretch with Desktop OS. The zip file is located at the following link: http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-09-08/
+2. Download the Raspbian Stretch with Desktop OS. The zip file is located at the following link: http://downloads.raspberrypi.org/raspbian/images/raspbian-2018-11-15/
 
 3. Unzip and write the downloaded image to the SD card using Win32DiskImager. This tool can be found at the following link: https://sourceforge.net/projects/win32diskimager/
 
 4. Run the Win32DiskImager to write the image to the SD card.
 
-![](assets/write_Raspbian_OS.png) 
+![](assets/Win32_write_Raspbian_OS.png) 
 
 <pre>
-a. Select the path to choose an image by clicking the subdirectory icon in the <b>Image File</b> field.
+a. Select the path to an image by clicking the subdirectory icon in the <b>Image File</b> field.
 b. Select the device drive in the <b>Device</b> drop down menu to write the Raspbian OS.
 c. Click <b>Write</b> to write the image to the SD card.
 </pre>
@@ -95,15 +95,15 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 ### Step 2: Install, Configure, and build the SDK
 
-1. Insert the microSD card with the Raspbian Stretch OS installed in the RPi 3.
+1. Insert the microSD card with the Raspbian Stretch OS installed in the RPi3.
 
-2. Connect the 5V supply to the J1 connector on the CX20924 EVK board. Use the +5V power supply included with the kit to power the CX20924 EVK board, Microphone / LED module, and the RPi 3. 
+2. Connect the 5V supply to the J1 connector on the CX20924 EVK board. Use the +5V power supply included with the kit to power the CX20924 EVK board, Microphone / LED module, and the RPi3. 
 
-**Note:** Power to the RPi 3 is provided from the CX20924 EVK board and the microUSB power on the RPi 3 is not used.
+**Note:** Power to the RPi3 is provided from the CX20924 EVK board and the microUSB power on the RPi3 is not used.
 
 ![](assets/Module_Connected_17.jpg)
 
-3. When the desktop loads, establish a WLAN or LAN connection. If using a WLAN connection, click on the network icon and select the desired network. 
+3. When the desktop loads, establish a WLAN or LAN connection.
 
 4. Open a terminal and send the following command to get the files necessary for installing the SDK.
 
@@ -121,31 +121,35 @@ c. Click <b>Write</b> to write the image to the SD card.
 
 6. You will need to provide your account credentials, answer several prompts, and acknowledge the Sensory license agreement. Once the Sensory license agreement is complete, the installation will take a few hours to finish.
 
-**Note**: Prior to this step you must have a registered product. Follow these [instructions](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile) to register your product and create a security profile.
+**Note**: If you haven’t already registered your device, you can do so at: https://developer.amazon.com/alexa/console/avs/home . To create a security profile, go to: https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile for step-by-step instructions.
 
-![](assets/step4.jpg)
+![](assets/install1.png)
 
-![](assets/step5.jpg)
+![](assets/install2.png)
 
-![](assets/step6.jpg)
 
-**For the 4-Mic setup, ensure option '2' is selected for the following screen:**
+**For the 4-Mic setup, ensure these options are selected for the following screens:**
 
-![](assets/step7.jpg)
+Select **3** for 32 LED ring.
+![](assets/install3.png)
 
-7. When the setup is complete, you will see a message prompting you to open a browser and go to http://localhost:3000 . 
+Select **2** for CX2X72X.
+![](assets/install4.png)
 
-When you navigate to the page, you will be asked to login with your Amazon account credentials. After logging in, you should see the page below:
+Select **1** for USB from DSP.
+![](assets/install5.png)
 
-![](assets/step8.jpg)
+Select **1** for Sensory.
+![](assets/install6.png)
 
-**Note**: If you run into issues accessing http://localhost:3000 verify internet connectivity. Else, check if the Allowed Origins/Allowed Return URLs are configured properly. (See Step 3 under Security Profile [here](https://github.com/alexa/alexa-avs-sample-app/wiki/Create-Security-Profile)
+Select **3** for None. 
+![](assets/install7.png)
 
-8. Once you have logged in to your Amazon account, you should see the following message in the terminal. You are done with the setup and ready to run the sample app! 
+Select **1** for On.
+![](assets/install8.png)
 
-**Note: Reboot the RPi 3 before running the setup**
 
-![](assets/step8_1.jpg)
+**Note: Reboot the RPi3 before running the setup**
 
 ---
 
@@ -162,11 +166,20 @@ Prior to completing the steps described in this section, the following tasks sho
 Open a terminal and send the following command to run the SDK sample app:
 
 `bash run.sh`
-	
-![](assets/step9_running.jpg)
+![](assets/install9.png)
 
-When the sample app is ready to be used, you should see the following screen:
+Find the following message (you may have to scroll up a bit):
 
-![](assets/step9_running2.jpg)
+![](assets/install10.png)
+
+Open up a browser and go to https://amazon.com/us/code (can be done on your RPi or PC) and log into the Amazon account you wish to use.
+![](assets/install11.png)
+
+Enter the code found in the AVS app (shown in previous picture) and hit continue.
+![](assets/install12.png)
+
+![](assets/install13.png)
+
+Once finished, you should see "Authorized!" in the terminal. The sample app is now ready to be used, try asking Alexa a question! 
 
 ---

@@ -10,6 +10,7 @@
 * [Unit and Integration Tests](https://github.com/alexa/avs-device-sdk/wiki/Unit-and-Integration-Tests)  
 * [API Reference](https://alexa.github.io/avs-device-sdk/) 
 * [Conexant Siena Driver](https://raw.githubusercontent.com/wiki/conexant/avs-device-sdk/assets/Conexant_Siena_Driver.rar)
+* [Troubleshooting](https://github.com/conexant/avs-device-sdk/wiki/Troubleshooting)
 
 **Guides**  
 * [Optimize libcurl for Size](https://github.com/alexa/alexa-client-sdk/wiki/Optimize-libcurl) 
