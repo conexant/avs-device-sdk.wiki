@@ -137,7 +137,7 @@ If using the Embedded Synaptics Smart Trigger (recommended), select **3** for No
 
 ![](assets/install6.png)
 
-If you selected you will be using the Embedded Synaptics Smart Trigger, select **1** for GPIO. Otherwise Select **2**.
+If you will be using the Embedded Synaptics Smart Trigger, select **1** for GPIO. Otherwise Select **2**.
 
 ![](assets/install7.png)
 
